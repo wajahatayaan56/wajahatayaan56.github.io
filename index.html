@@ -435,11 +435,48 @@ nav a.l:hover .rl b,nav a.l:focus-visible .rl b{transform:translateY(-1.4em)}
 .hgrid .cta .hb{padding-left:20px;padding-right:20px}
 @media(max-width:980px){.hero{opacity:1!important}.idw{overflow:visible}}
 @media(max-width:700px){.hgrid .cta .hb{padding:13px 10px}}
+
+/* ================= v4: live section island ================= */
+@property --sk{syntax:"<color>";inherits:true;initial-value:#4c9bff}
+nav{--sk:#4c9bff;transition:background .5s,box-shadow .5s,translate .55s cubic-bezier(.19,.8,.25,1),scale .35s cubic-bezier(.19,.8,.25,1),--sk .7s}
+nav.pulse{scale:1.045}
+nav.cmp{box-shadow:inset 0 1.5px 0 rgba(255,255,255,.55),inset 0 0 30px color-mix(in srgb,var(--sk) 18%,transparent),0 22px 50px -18px rgba(0,0,0,.65),0 0 46px -10px var(--sk)}
+nav.cmp .nbd{background:conic-gradient(from var(--ang),transparent 0 50%,var(--sk) 72%,color-mix(in srgb,var(--sk) 40%,#fff) 80%,transparent 92%)}
+nav.cmp .npr{background:linear-gradient(90deg,transparent,var(--sk));box-shadow:0 0 10px var(--sk)}
+.lw{display:flex;align-items:center;gap:2px;max-width:760px;overflow:hidden;opacity:1;transition:max-width .75s cubic-bezier(.19,.8,.25,1),opacity .45s .12s}
+.isl{position:relative;z-index:1;display:flex;align-items:center;gap:10px;max-width:0;height:40px;padding:0;margin:0;opacity:0;overflow:hidden;white-space:nowrap;border:0;border-radius:99px;background:none;color:var(--ink);font:inherit;cursor:pointer;transition:max-width .75s cubic-bezier(.19,.8,.25,1),opacity .35s,padding .6s cubic-bezier(.19,.8,.25,1)}
+.isl:focus-visible{outline:2px solid var(--sk);outline-offset:-2px}
+nav.cmp .isl{max-width:440px;opacity:1;padding:0 8px 0 10px}
+nav.cmp .lw{max-width:0;opacity:0;transition:max-width .6s cubic-bezier(.19,.8,.25,1),opacity .2s}
+nav.cmp .ni{opacity:0!important}
+@media(hover:hover) and (pointer:fine){nav.cmp:hover .isl,nav.cmp.exp .isl{max-width:0;opacity:0;padding:0}nav.cmp:hover .lw,nav.cmp.exp .lw{max-width:760px;opacity:1;transition:max-width .75s cubic-bezier(.19,.8,.25,1),opacity .45s .12s}nav.cmp:hover .ni,nav.cmp.exp .ni{opacity:1!important}}
+.isc{position:relative;display:grid;place-items:center;width:12px;height:12px}.isc i{width:8px;height:8px;border-radius:50%;background:var(--sk);box-shadow:0 0 10px var(--sk)}.isc::after{content:"";position:absolute;inset:0;border-radius:50%;border:1.5px solid var(--sk);animation:isPg 2s ease-out infinite}
+@keyframes isPg{from{transform:scale(.6);opacity:1}to{transform:scale(2.4);opacity:0}}
+.isn{display:flex;align-items:baseline;gap:1px;font:700 11px ui-monospace,Menlo,Consolas,monospace;color:var(--mute)}
+.isnr{position:relative;display:inline-block;width:2.2ch;height:16px;overflow:hidden;color:var(--sk);font-size:13px}.isnr span{position:absolute;left:0;top:0;line-height:16px}
+.isn em{font-style:normal;opacity:.7}
+.isv{width:1px;height:20px;background:linear-gradient(transparent,color-mix(in srgb,var(--sk) 70%,transparent),transparent)}
+.isw{display:flex;flex-direction:column;gap:4px;padding-top:2px}
+.ist{position:relative;display:block;height:18px;overflow:hidden;perspective:300px;transition:width .6s cubic-bezier(.19,.8,.25,1)}
+.ilb{position:absolute;left:0;top:0;white-space:nowrap;font:800 13px/18px Sora,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--ink)}
+.ilb i{display:inline-block;font-style:normal;opacity:0;transform:translateY(100%) rotateX(-90deg);filter:blur(3px);animation:ilIn .65s cubic-bezier(.19,.8,.25,1) forwards;animation-delay:calc(var(--i)*30ms)}
+.ilb i:first-child{color:var(--sk)}
+.ilb.out i{opacity:1;transform:none;filter:none;animation:ilOut .38s cubic-bezier(.7,0,.84,0) forwards;animation-delay:calc(var(--i)*14ms)}
+@keyframes ilIn{to{opacity:1;transform:none;filter:none}}@keyframes ilOut{to{opacity:0;transform:translateY(-100%) rotateX(90deg);filter:blur(3px)}}
+.nrl{animation:nrIn .55s cubic-bezier(.19,.8,.25,1) both}.nrl.out{animation:nrOut .35s cubic-bezier(.7,0,.84,0) forwards}
+@keyframes nrIn{from{transform:translateY(100%);opacity:0}}@keyframes nrOut{to{transform:translateY(-100%);opacity:0}}
+.isp{display:block;height:2px;border-radius:2px;background:color-mix(in srgb,var(--ink) 14%,transparent);overflow:hidden}.isp i{display:block;height:100%;width:100%;background:linear-gradient(90deg,color-mix(in srgb,var(--sk) 40%,transparent),var(--sk));transform:scaleX(0);transform-origin:0 50%;box-shadow:0 0 8px var(--sk)}
+.isd{display:flex;align-items:center;gap:4px;margin-left:2px}.isd i{display:block;flex:none;width:5px;height:5px;border-radius:3px;background:color-mix(in srgb,var(--ink) 22%,transparent);transition:width .45s cubic-bezier(.19,.8,.25,1),background .45s,box-shadow .45s}.isd i.dn{background:color-mix(in srgb,var(--sk) 50%,transparent)}.isd i.on{width:18px;background:var(--sk);box-shadow:0 0 8px var(--sk)}
+.isl::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;background:linear-gradient(100deg,transparent 25%,color-mix(in srgb,var(--sk) 40%,transparent) 50%,transparent 75%);transform:translateX(-130%)}
+.isl.swp::after{animation:isSw .9s cubic-bezier(.19,.8,.25,1)}@keyframes isSw{to{transform:translateX(130%)}}
+@media(max-width:700px){nav.cmp #ml{display:none}nav.cmp .nclk{display:none}nav.cmp #mb{padding:0 6px 0 10px;gap:0}.isl{gap:8px}nav.cmp .isl{padding:0 6px 0 4px}.ilb{font-size:12px;letter-spacing:.1em}}
+@media(max-width:520px){.isd{display:none}}
+@media(prefers-reduced-motion:reduce){.ilb i{opacity:1!important;transform:none!important;filter:none!important}.ilb.out{display:none}.nrl.out{display:none}}
 </style></head><body>
 <div id="pl" aria-hidden="true"><svg class="plm" viewBox="0 0 108 90"><defs><linearGradient id="plg" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#4c9bff"/><stop offset=".55" stop-color="#7b7cff"/><stop offset="1" stop-color="#f2b84b"/></linearGradient></defs><path class="p1" d="M8 18 22 72 34 36 46 72 60 18"/><path class="p2" d="M62 72 80 18 98 72M69 54H91"/></svg><div class="pln">WAJAHAT ALI</div><div class="plb"><i id="plb"></i></div><pre class="pll" id="pll"></pre><div class="plp" id="plp">000</div></div>
 <div id="aur" aria-hidden="true"><i></i><i></i><i></i></div><div id="grain" aria-hidden="true"></div>
 <canvas id="gl" aria-hidden="true"></canvas><div id="bar"></div>
-<nav><i class="nbd" aria-hidden="true"></i><i class="npr" aria-hidden="true"></i><div class="w"><i class="ni"></i><a class="logo" href="#top" aria-label="Wajahat Ali, back to top"><b>WA</b></a><button id="mb" aria-label="Menu" aria-expanded="false" aria-controls="mp"><span class="bx"><i></i><i></i><i></i></span><b id="ml">Menu</b></button><a class="l" href="#about"><span class="rl"><b>About</b></span></a><a class="l" href="#work"><span class="rl"><b>Work</b></span></a><a class="l" href="#projects"><span class="rl"><b>Projects</b></span></a><a class="l" href="#skills"><span class="rl"><b>Skills</b></span></a><a class="l" href="#certs"><span class="rl"><b>Certs</b></span></a><a class="l" href="#contact"><span class="rl"><b>Contact</b></span></a><span class="nclk" id="nclk" title="Riyadh time"><i></i>RUH <b>--:--</b></span><button id="tb" aria-label="Open interactive terminal" title="Secret terminal (press /)">&gt;_</button><button id="th" aria-label="Toggle dark mode"><svg class="sn" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg class="mn" viewBox="0 0 24 24" fill="currentColor"><path d="M21 12.8A9 9 0 1111.2 3a7 7 0 009.8 9.8z"/></svg></button></div></nav>
+<nav><i class="nbd" aria-hidden="true"></i><i class="npr" aria-hidden="true"></i><div class="w"><i class="ni"></i><button id="mb" aria-label="Menu" aria-expanded="false" aria-controls="mp"><span class="bx"><i></i><i></i><i></i></span><b id="ml">Menu</b></button><button class="isl" id="isl" type="button" aria-label="Current section: Home. Open menu"><span class="isc"><i></i></span><span class="isn"><span class="isnr" id="isN"></span><em id="isTot">/09</em></span><span class="isv"></span><span class="isw"><span class="ist" id="isT"></span><i class="isp"><i id="isP"></i></i></span><span class="isd" id="isD"></span></button><span class="lw" id="lw"><a class="l" href="#about"><span class="rl"><b>About</b></span></a><a class="l" href="#work"><span class="rl"><b>Work</b></span></a><a class="l" href="#projects"><span class="rl"><b>Projects</b></span></a><a class="l" href="#skills"><span class="rl"><b>Skills</b></span></a><a class="l" href="#certs"><span class="rl"><b>Certs</b></span></a><a class="l" href="#contact"><span class="rl"><b>Contact</b></span></a></span><span class="nclk" id="nclk" title="Riyadh time"><i></i>RUH <b>--:--</b></span><button id="tb" aria-label="Open interactive terminal" title="Secret terminal (press /)">&gt;_</button><button id="th" aria-label="Toggle dark mode"><svg class="sn" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg class="mn" viewBox="0 0 24 24" fill="currentColor"><path d="M21 12.8A9 9 0 1111.2 3a7 7 0 009.8 9.8z"/></svg></button></div></nav>
 <div class="mv" id="mv"></div><div class="mp" id="mp"><div class="mpi"><a href="#about" style="--i:0"><em>01</em><span>About</span></a><a href="#work" style="--i:1"><em>02</em><span>Work</span></a><a href="#projects" style="--i:2"><em>03</em><span>Projects</span></a><a href="#skills" style="--i:3"><em>04</em><span>Skills</span></a><a href="#certs" style="--i:4"><em>05</em><span>Certs</span></a><a href="#contact" style="--i:5"><em>06</em><span>Contact</span></a></div></div>
 
 <header class="hero" id="top"><div class="w hgrid"><div class="hc"><div class="lq"><canvas id="rain" aria-hidden="true"></canvas></div>
@@ -807,7 +844,7 @@ if('IntersectionObserver' in window){var need=['about','work','projects','skills
 function tick(){try{ck.textContent=new Intl.DateTimeFormat('en-GB',{hour:'2-digit',minute:'2-digit',hour12:false,timeZone:'Asia/Riyadh'}).format(new Date())}catch(e){}}
 if(ck){tick();setInterval(tick,15000)}
 function ns(){q=0;var y=sy(),p=Math.min(1,y/Math.max(1,H.scrollHeight-innerHeight));if(np)np.style.transform='scaleX('+p.toFixed(3)+')';if(y>400)ach('scroll');
-var d=y-ly;if(Math.abs(d)<6)return;if(y<240||d<0||nv.classList.contains('open')||H.classList.contains('tmo-open'))nv.classList.remove('hid');else nv.classList.add('hid');ly=y}
+var d=y-ly;if(Math.abs(d)<6)return;nv.classList.remove('hid');ly=y}
 addEventListener('scroll',function(){if(!q){q=1;requestAnimationFrame(ns)}},{passive:true});ns();
 nv.addEventListener('focusin',function(){nv.classList.remove('hid')})})();
 
@@ -883,5 +920,36 @@ if(!typing&&!e.ctrlKey&&!e.metaKey&&!e.altKey&&(e.key==='/'||e.key==='`')){e.pre
 /* Konami code → party */
 var K=['ArrowUp','ArrowUp','ArrowDown','ArrowDown','ArrowLeft','ArrowRight','ArrowLeft','ArrowRight','b','a'],kp=0;document.addEventListener('keydown',function(e){var k=e.key.length===1?e.key.toLowerCase():e.key;kp=(k===K[kp])?kp+1:(k===K[0]?1:0);if(kp===K.length){kp=0;confetti();toast('🕹️','Konami code!','Old-school gamer detected. Respect.','Secret')}})})();
 })();
+</script>
+<script>
+/* ===== v4: live section island in the header ===== */
+(function(){
+var $=function(s){return document.querySelector(s)},H=document.documentElement,RM=matchMedia('(prefers-reduced-motion:reduce)').matches,
+nv=$('nav'),isl=$('#isl'),T=$('#isT'),N=$('#isN'),P=$('#isP'),D=$('#isD'),lw=$('#lw');if(!nv||!isl)return;
+var SL=[['top','Home','#4c9bff'],['edu','Education','#f2b84b'],['me','Profile','#a78bfa'],['about','About','#38bdf8'],['work','Experience','#22d3ee'],['projects','Projects','#fb7185'],['skills','Skills','#34d399'],['certs','Certifications','#e8a33d'],['contact','Contact','#8b9bff']].filter(function(x){return document.getElementById(x[0])}),
+EL=SL.map(function(x){return document.getElementById(x[0])}),cur=-1,q=0,first=true,pt=0;
+$('#isTot').textContent='/'+('0'+SL.length).slice(-2);
+D.innerHTML=SL.map(function(){return'<i></i>'}).join('');var dots=[].slice.call(D.children);
+function label(txt){var sp=document.createElement('span');sp.className='ilb';sp.innerHTML=txt.split('').map(function(c,i){return'<i style="--i:'+i+'">'+(c===' '?'&nbsp;':c)+'</i>'}).join('');
+[].forEach.call(T.querySelectorAll('.ilb:not(.out)'),function(o){o.classList.add('out');setTimeout(function(){o.parentNode&&o.parentNode.removeChild(o)},RM?0:700)});
+T.appendChild(sp);T.style.width=sp.offsetWidth+'px';if(first)[].forEach.call(sp.querySelectorAll('i'),function(i){i.style.animationDuration='0s'})}
+function num(n){var sp=document.createElement('span');sp.className='nrl';sp.textContent=('0'+n).slice(-2);[].forEach.call(N.querySelectorAll('.nrl:not(.out)'),function(o){o.classList.add('out');setTimeout(function(){o.parentNode&&o.parentNode.removeChild(o)},RM?0:500)});N.appendChild(sp)}
+function change(i){var x=SL[i];cur=i;nv.style.setProperty('--sk',x[2]);label(x[1]);num(i+1);
+dots.forEach(function(d,j){d.classList.toggle('on',j===i);d.classList.toggle('dn',j<i)});
+isl.setAttribute('aria-label','Current section: '+x[1]+'. Open menu');
+if(!first&&!RM){isl.classList.remove('swp');void isl.offsetWidth;isl.classList.add('swp');if(nv.classList.contains('cmp')){nv.classList.add('pulse');clearTimeout(pt);pt=setTimeout(function(){nv.classList.remove('pulse')},220)}}first=false}
+function upd(){q=0;var vh=innerHeight,line=vh*.35,i=0,k,r,y=H.scrollTop||document.body.scrollTop;
+for(k=0;k<EL.length;k++){if(EL[k].getBoundingClientRect().top<=line)i=k}
+if(y+vh>=H.scrollHeight-4)i=EL.length-1;
+r=EL[i].getBoundingClientRect();var nx=i+1<EL.length?EL[i+1].getBoundingClientRect().top:r.bottom,p=(line-r.top)/Math.max(1,nx-r.top);if(i===EL.length-1&&y+vh>=H.scrollHeight-4)p=1;
+P.style.transform='scaleX('+Math.max(0,Math.min(1,p)).toFixed(3)+')';
+if(i!==cur)change(i);
+nv.classList.toggle('cmp',y>vh*.55)}
+addEventListener('scroll',function(){if(!q){q=1;requestAnimationFrame(upd)}},{passive:true});addEventListener('resize',upd);
+/* open the menu from the island: phones → menu panel; keyboard → expand links */
+isl.addEventListener('click',function(){if(innerWidth<=700){var mb=$('#mb');mb&&mb.click()}else{nv.classList.add('exp');var a=lw.querySelector('a');a&&a.focus()}});
+lw.addEventListener('focusin',function(){nv.classList.add('exp')});lw.addEventListener('focusout',function(e){if(!lw.contains(e.relatedTarget))nv.classList.remove('exp')});
+nv.addEventListener('pointerleave',function(){if(!lw.contains(document.activeElement))nv.classList.remove('exp')});
+upd()})();
 </script>
 </body></html>
